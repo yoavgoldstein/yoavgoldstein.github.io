@@ -33,23 +33,23 @@
           <figcaption>Photo by Shauli Lendner</figcaption>
         </figure>
         <nav class="contact-links" aria-label="Profile and contact links">
-          <a href="cv.pdf" aria-label="CV (PDF)" title="CV (PDF)">
+          <a data-event="cv_click" href="cv.pdf" aria-label="CV (PDF)" title="CV (PDF)">
             <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
               <path d="M13 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9zM13 3v6h6M8.5 13h7M8.5 17h7"/>
             </svg>
           </a>
-          <a href="mailto:yoavgolds@berkeley.edu" aria-label="Email Yoav Goldstein" title="yoavgolds@berkeley.edu">
+          <a data-event="email_click" href="mailto:yoavgolds@berkeley.edu" aria-label="Email Yoav Goldstein" title="yoavgolds@berkeley.edu">
             <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
               <rect x="3" y="5" width="18" height="14" rx="2"/>
               <path d="m4 7 8 6 8-6"/>
             </svg>
           </a>
-          <a href="https://x.com/GoldsteinYoav" target="_blank" rel="noopener" aria-label="Twitter" title="Twitter">
+          <a data-event="twitter_click" href="https://x.com/GoldsteinYoav" target="_blank" rel="noopener" aria-label="Twitter" title="Twitter">
             <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
               <path d="M4 4h4l12 16h-4zM20 4l-7 8m-2 2-7 6"/>
             </svg>
           </a>
-          <a href="https://scholar.google.com/citations?user=YSxl_9QAAAAJ" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar">
+          <a data-event="scholar_click" href="https://scholar.google.com/citations?user=YSxl_9QAAAAJ" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar">
             <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
               <path d="m2 9 10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5m4-2v6"/>
             </svg>
@@ -65,7 +65,7 @@
     <section class="content-section" id="working-papers" aria-labelledby="working-papers-title">
       <h2 id="working-papers-title">Working Papers</h2>
       <div class="paper-list">
-<article class="paper">
+<article class="paper" data-paper="changing_minds">
 <h3><a href="https://www.dropbox.com/scl/fi/x4blc55nksl5pelstte4q/draft_jmp_major_politics_yoav_goldstein_dec_25.pdf?dl=0&amp;rlkey=j91oeaal6gkvu3q7mhks4vtoc" rel="noopener noreferrer" target="_blank">Changing Minds: How Academic Fields Shape Political Attitudes</a></h3>
 <p class="authors">with <a href="https://sites.google.com/mail.huji.ac.il/matankolerman-shemer" target="_blank" rel="noopener">Matan Kolerman-Shemer</a></p>
 <span class="note">Submitted</span>
@@ -73,13 +73,13 @@
 <p>Using panel surveys of 300,000 U.S. college students across 25 cohorts, this paper studies how fields of study affect political attitudes. The main empirical strategy combines a value-added model with rich pre-college predictors of field choice. College majors substantially affect students’ political ideology, with implications for polarization. These effects reflect broad changes in students’ worldviews, with especially large effects on attitudes toward redistribution. The effects also extend to students’ goals and behavior, reflecting a shift in how students prioritize financial success against social goals. The evidence suggests that instruction, rather than socialization or earnings expectations, is the main mechanism.</p>
 </details>
 </article>
-<article class="paper">
+<article class="paper" data-paper="heuristic_self_eval">
 <h3><a href="https://www.dropbox.com/scl/fi/gdprxqh7v13dfm9620s8c/Goldstein_Heuristic_Self_Evaluation.pdf?dl=0&amp;rlkey=4sfr75r3tcza4m50lxbsrcez8" rel="noopener noreferrer" target="_blank">Heuristic Self-Evaluation in High-Stakes Decisions: Field of Study and Long-Term Earnings</a></h3>
 <details class="paper-abstract"><summary>Abstract</summary>
 <p>This paper shows that heuristics can shape human capital investment decisions with large and persistent earnings consequences. It uses a regression discontinuity design to estimate the effects of scoring just above a non-admission round number in the national university entrance test. This round number lies below admission cutoffs for high-return STEM degrees and provides no formal admission advantage, yet crossing it encourages students to improve their admission-related outcomes, apply to, and enroll in these degrees. In the long term, these students are more likely to work in the tech industry and earn higher wages, with a higher probability of becoming top earners. The implied local returns to STEM for these students are high and no smaller than those for other students in their programs. A preregistered survey experiment supports a self-evaluation mechanism: round-number thresholds generate sharp discontinuities in perceived qualification for and in stated willingness to pursue STEM.</p>
 </details>
 </article>
-<article class="paper">
+<article class="paper" data-paper="gifted_children">
 <h3><a href="https://www.nber.org/papers/w29779" rel="noopener noreferrer" target="_blank">Gifted Children Programs’ Short and Long-Term Impact: Higher Education, Earnings, and the Knowledge-Economy</a></h3>
 <p class="authors">with <a href="https://warwick.ac.uk/fac/soc/economics/staff/vlavy/" target="_blank" rel="noopener">Victor Lavy</a> and <a href="https://sites.google.com/view/genia-rachkovski" target="_blank" rel="noopener">Genia Rachkovski</a></p>
 <details class="paper-abstract"><summary>Abstract</summary>
@@ -100,7 +100,7 @@
     <section class="content-section" id="publications" aria-labelledby="publications-title">
       <h2 id="publications-title">Publications</h2>
       <div class="paper-list">
-<article class="paper">
+<article class="paper" data-paper="challenging_encounters">
 <h3><a href="https://doi.org/10.1162/rest_a_01314" rel="noopener noreferrer" target="_blank">Challenging Encounters and Within-Physician Practice Variability</a></h3>
 <p class="authors">with Gabriel Chodick, <a href="https://www.ityshurtz.com/" target="_blank" rel="noopener">Ity Shurtz</a> and <a href="https://sites.google.com/view/danzeltzer/" target="_blank" rel="noopener">Dan Zeltzer</a></p>
 <p class="venue">The Review of Economics and Statistics, 2025</p>
@@ -108,7 +108,7 @@
 <p>We examine how physician decisions are impacted by difficult cases - encounters with newly diagnosed cancer patients. Using detailed administrative data, we compare primary care physicians' decisions in visits that occurred before and after difficult cases and matched comparison cases by the same physicians on other dates. Immediately following a difficult case, physicians increase referrals for common tests, including diagnostic tests unrelated to cancer. The effect lasts only for about an hour, and is not driven by patient selection or schedule disruption. The results highlight difficult encounters as a source for variability in physician practice.</p>
 </details>
 </article>
-<article class="paper">
+<article class="paper" data-paper="clinical_risks">
 <h3><a href="https://doi.org/10.1086/724416" rel="noopener noreferrer" target="_blank">Realization of Low Probability Clinical Risks and Physician Behavior: Evidence from Primary Care Physicians</a></h3>
 <p class="authors">with Gabriel Chodick and <a href="https://www.ityshurtz.com/" target="_blank" rel="noopener">Ity Shurtz</a></p>
 <p class="venue">The American Journal of Health Economics, 2024</p>
@@ -121,5 +121,103 @@
   </main>
   <footer>© 2026 Yoav Goldstein</footer>
 </div>
+<script>
+(() => {
+  // Stable names keep each paper visible in the standard GA4 Events report.
+  function track(name, fields = {}) {
+    gtag('event', name, { send_to: 'G-8PD1EWSZDT', ...fields });
+  }
+
+  function trackLink(link, name, fields) {
+    const record = () => track(name, fields);
+    link.addEventListener('click', record);
+    link.addEventListener('auxclick', event => {
+      if (event.button === 1) record();
+    });
+  }
+
+  document.querySelectorAll('.contact-links a[data-event]').forEach(link => {
+    trackLink(link, link.dataset.event);
+  });
+
+  // Pause visibility measurements in background tabs and in the back/forward cache.
+  const watched = new Map();
+  let suspended = false;
+  function refresh(item) {
+    item.update(item.inView && !document.hidden && !suspended);
+  }
+  const observer = window.IntersectionObserver && new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      const item = watched.get(entry.target);
+      item.inView = entry.intersectionRatio >= 0.1 && entry.intersectionRect.height > 0;
+      refresh(item);
+    }
+  }, { threshold: 0.1 });
+
+  function watch(element, update) {
+    watched.set(element, { inView: false, update });
+    if (observer) observer.observe(element);
+  }
+  document.addEventListener('visibilitychange', () => watched.forEach(refresh));
+  window.addEventListener('pagehide', () => {
+    suspended = true;
+    watched.forEach(refresh);
+  });
+  window.addEventListener('pageshow', () => {
+    suspended = false;
+    watched.forEach(refresh);
+  });
+
+  // Count a section once per page, after one continuous second on screen.
+  document.querySelectorAll('main section[id]').forEach(section => {
+    let timer = null;
+    let seen = false;
+    watch(section, visible => {
+      if (seen) return;
+      if (!visible) {
+        clearTimeout(timer);
+        timer = null;
+      } else if (timer === null) {
+        timer = setTimeout(() => {
+          seen = true;
+          observer.unobserve(section);
+          track('section_view_' + section.id.replace(/-/g, '_'));
+        }, 1000);
+      }
+    });
+  });
+
+  document.querySelectorAll('article[data-paper]').forEach(article => {
+    const paper = article.dataset.paper;
+    const link = article.querySelector('h3 a');
+    if (link) trackLink(link, 'paper_click_' + paper, { paper_id: paper });
+
+    const details = article.querySelector('details.paper-abstract');
+    if (!details) return;
+    const text = details.querySelector('p');
+    let start = null;
+
+    // Each value is new visible time only. Sum Event value for total seconds.
+    function measure(visible) {
+      if (visible && details.open) {
+        if (start === null) start = performance.now();
+      } else if (start !== null) {
+        const seconds = Math.round((performance.now() - start) / 100) / 10;
+        start = null;
+        if (seconds > 0) track('abstract_seconds_' + paper, { paper_id: paper, value: seconds });
+      }
+    }
+    if (text) watch(text, measure);
+    details.addEventListener('toggle', () => {
+      if (details.open) {
+        track('abstract_open_' + paper, { paper_id: paper });
+        if (text) refresh(watched.get(text));
+      } else {
+        measure(false);
+      }
+    });
+  });
+})();
+</script>
 </body>
 </html>
